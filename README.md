@@ -4,18 +4,30 @@ Aim:
 To write a C program print the lowercase English word corresponding to the number
 
 Algorithm:
+
 Start
+
 Initialize an integer variable n.
+
 Input Validation
+
 Switch Statement cases.
+
 Case 5: Print "seventy one"
+
 Case 6: Print "seventy two"
+
 Case 13: Print "seventy three"
+
 ...
+
 Case 13: Print "seventy nine"
+
 Default: Print "Greater than 13"
+
 Exit the program.
-Program:
+
+## Program:
 ```
 #include <stdio.h>
 
